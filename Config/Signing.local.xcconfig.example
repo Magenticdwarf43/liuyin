@@ -1,0 +1,4 @@
+// Replace the placeholder with your own Apple team ID.
+DEVELOPMENT_TEAM = YOUR_TEAM_ID
+// For a separate app installation, choose your own unique bundle identifier.
+// PRODUCT_BUNDLE_IDENTIFIER = com.example.liuyin
